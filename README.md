@@ -6,12 +6,13 @@
 
 | Total Problems | Topics |
 |---|---|
-| 70 | 15 |
+| 71 | 16 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
+- [Uncategorized](#uncategorized) (1)
 - [binary search](#binary-search) (7)
 - [brute force](#brute-force) (11)
 - [constructive algorithms](#constructive-algorithms) (15)
@@ -29,6 +30,12 @@
 - [two pointers](#two-pointers) (1)
 
 ---
+
+### Uncategorized
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 102267B | [Primes](https://codeforces.com/contest/102267/problem/B) | Unrated | [C++17 (GCC 7-32)](https://github.com/Thushara3005/Codeforces-Solutions/blob/HEAD/102267/B%20-%20Primes/solution.cpp) |
 
 ### binary search
 
