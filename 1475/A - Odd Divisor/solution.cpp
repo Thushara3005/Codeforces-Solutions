@@ -1,8 +1,8 @@
-#include <bits/stdc++.h>
+#include<bits/stdc++.h>
 using namespace std;
- 
+ 
 int main() {
-    long long t;
+    int t;
     cin>>t;
     while(t--){
         long long n;
@@ -15,8 +15,7 @@ int main() {
         }
         else{
             cout<<"YES"<<endl;
-        }
-        
+        }   
     }
-    return 0;
+  return 0;
 }
